@@ -1,0 +1,46 @@
+================================================
+          DSP / FIR FILTER TESTBENCH
+================================================
+
+-----------------------------------------------
+RESET TEST
+-----------------------------------------------
+RESET TEST : PASS
+
+-----------------------------------------------
+TEST 1 : IMPULSE RESPONSE
+-----------------------------------------------
+Input  = 10
+Output = 10
+IMPULSE TEST 1 : PASS
+
+Input  = 0
+Output = 20
+IMPULSE TEST 2 : PASS
+
+Input  = 0
+Output = 20
+IMPULSE TEST 3 : PASS
+
+Input  = 0
+Output = 10
+IMPULSE TEST 4 : PASS
+
+-----------------------------------------------
+TEST 2 : CONSTANT INPUT
+-----------------------------------------------
+Input  = 5
+Output = 30
+CONSTANT INPUT TEST : PASS
+
+-----------------------------------------------
+TEST 3 : NEGATIVE INPUT
+-----------------------------------------------
+Input  = -5
+Output = -30
+NEGATIVE INPUT TEST : PASS
+
+================================================
+          DSP UNIT TEST : PASS
+          ALL TESTS PASSED
+================================================
